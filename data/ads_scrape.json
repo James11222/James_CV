@@ -33,7 +33,7 @@
       "Loring, Burlen",
       "Barnier, Guillaume"
     ],
-    "citations": 0,
+    "citations": 1,
     "doctype": "eprint",
     "doi": "10.48550/arXiv.2607.20704",
     "page": null,
@@ -56,7 +56,7 @@
       "Guachalla, Bernardita Ried",
       "Schaan, Emmanuel"
     ],
-    "citations": 20,
+    "citations": 18,
     "doctype": "article",
     "doi": "10.1093/mnras/stag031",
     "page": null,
@@ -74,7 +74,7 @@
       "Bayer, Adrian E.",
       "Liu, Jia"
     ],
-    "citations": 13,
+    "citations": 12,
     "doctype": "article",
     "doi": "10.1103/grx3-hj7w",
     "page": 63516,
@@ -94,7 +94,7 @@
       "Hou, Jiamin",
       "Greco, Alessandro"
     ],
-    "citations": 2,
+    "citations": 3,
     "doctype": "eprint",
     "doi": "10.48550/arXiv.2412.03967",
     "page": null,
@@ -280,7 +280,7 @@
       "Van Dyk, S. D.",
       "Yadav, L."
     ],
-    "citations": 27,
+    "citations": 26,
     "doctype": "article",
     "doi": "10.1093/mnras/stac3234",
     "page": 248,
@@ -298,7 +298,7 @@
       "Li, Zack",
       "Liu, Jia"
     ],
-    "citations": 22,
+    "citations": 23,
     "doctype": "article",
     "doi": "10.1103/PhysRevD.107.023514",
     "page": 23514,
